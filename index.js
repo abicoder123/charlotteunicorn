@@ -1,8 +1,18 @@
-const button = document.getElementById("unicornbtn");
-const message = document.getElementById("message");
+    let emoji = document.getElementById("unicorn");
 
-button.addEventListener("click", function() {
-  message.textContent = "YAY!!! You win!";
-});
+    function moveEmoji() {
+        let x = Math.random() * 700;
+        let y = Math.random() * 300;
+
+        emoji.style.left = x + "px";
+        emoji.style.top = y + "px";
+    }
+
+    setInterval(moveEmoji, 266);
 
 
+
+   unicorn.onclick = () => {
+    message.innerHTML = "YAYAYAYAY YOU WINN!!!!";
+    emoji.style.display = "none";
+};
