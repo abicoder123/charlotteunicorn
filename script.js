@@ -1,7 +1,7 @@
     let unicorn = document.getElementById("unicorn");
 
     function moveEmoji() {
-        let x = Math.random() * 700;
+        let x = Math.random() * 800;
         let y = Math.random() * 300;
 
         unicorn.style.left = x + "px";
